@@ -1,6 +1,6 @@
 Welcome to the idris-patterns wiki!
 
 
-map : (a -> b) -> [a]_I -> [b]_J
+map : :math:`(a -> b) -> [a]_I -> [b]_J`
 
 :math:`E[(Y - g(X))^{2} | X = x]`
